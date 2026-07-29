@@ -232,3 +232,4 @@ space9-frontend
 * CloudFront is responsible for caching and global content delivery.
 * The backend API endpoint is configured using the `API_URL` repository variable.
 * Infrastructure provisioning is managed separately in the `production-eks-devops-platform` repository.
+Test
